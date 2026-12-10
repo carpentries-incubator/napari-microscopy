@@ -528,7 +528,7 @@ When the cells lie at the centre of each pixel, we can easily detect them as
 separate objects in our final image. The issue comes when the cells are offset 
 from the pixel grid - which will happen very regularly in a real life scenario! 
 Keeping the same 10 micrometre spacing, but offsetting the grid slightly results 
-in a final image where where we can no longer separate the two cells:
+in a final image where we can no longer separate the two cells:
 
 ![](fig/nyquist-2.png){alt="Left - a diagram of two round cells (blue, 10 
 micrometre wide) overlaid by a misaligned 10 micrometre pixel grid. 
